@@ -50,7 +50,24 @@ new THREE.PerspectiveCamera(fov, aspect, near, far)
 - near보다 가깝거나 far보다 먼 것은 렌더링되지 않는다
 - near and far planes의 높이는 fov에 의해 결정된다.
 - near and far planes의 너비는 fov와 aspect에 의해 결정된다.
-- 이 네 개의 세팅은 "frustum"을 정의한다. 
+- 이 네 개의 세팅은 "frustum"을 정의한다.
+
+# 4. [BoxGeometry](https://threejs.org/docs/#api/en/geometries/BoxGeometry)
+
+# 5. [MeshBasicMaterial](https://threejs.org/docs/?q=meshbasi#api/en/materials/MeshBasicMaterial)
+- not affected by lights
+
+# 6. [requestAnimationFrame](https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame)
+- 애니메이션을 브라우저에서 돌리고 싶을 때 사용
+- 콜백 함수를 전달 → 브라우저는 페이지를 리렌더하기 전마다 콜백 함수를 실행
+- 대부분의 브라우저에서 background tabs 및 hidden iframe에서 requestAnimationFrame() 호출이 중지됨 → 성능 향상 및 배터리 개선
+
+# 7. [DirectionalLight](https://threejs.org/docs/index.html?q=direc#api/en/lights/DirectionalLight)
+- position과 target이 있음
+- 둘 다 기본 값이 0, 0, 0
+
+# 8. [MeshPhongMaterial](https://threejs.org/docs/?q=meshphon#api/en/materials/MeshPhongMaterial)
+- MeshBasicMaterial과 달리 빛에 영향을 받음
 
 # 출처
 - https://threejs.org/manual/#en/fundamentals
