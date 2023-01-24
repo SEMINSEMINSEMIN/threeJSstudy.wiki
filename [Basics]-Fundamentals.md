@@ -1,3 +1,4 @@
+[해당 브랜치](https://github.com/SEMINSEMINSEMIN/threeJSstudy/tree/Basics_Fundamentals)
 # 1. Three.js 기본 구조
 <img width="968" alt="스크린샷 2023-01-24 오후 8 11 22" src="https://user-images.githubusercontent.com/104843477/214277027-907d25f8-91c1-4f70-8770-692d72ad1ab4.png">
 
