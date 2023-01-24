@@ -1,24 +1,41 @@
-# Three.js 기본 구조
+# 1. Three.js 기본 구조
 <img width="968" alt="스크린샷 2023-01-24 오후 8 11 22" src="https://user-images.githubusercontent.com/104843477/214277027-907d25f8-91c1-4f70-8770-692d72ad1ab4.png">
 
 <img width="622" alt="스크린샷 2023-01-24 오후 8 18 08" src="https://user-images.githubusercontent.com/104843477/214278356-d373956f-d517-4283-a423-e477dd6fac12.png">
 
-## Renderer
-- 카메라에 담긴 장면을 웹사이트에 구현해주는 렌더러
+## 1.1. Renderer
+- 카메라에 담긴 장면을 웹사이트에 구현
+- it renders (draws) the portion of the 3D scene that is inside the frustum of the camera as a 2D image to a canvas.
+- [📎 frustrum이란?](https://blog.naver.com/ascd1212/222752708401)
 
-## Scene
-- 최상위 노드
+## 1.2. Scene
+- [scenegraph](https://threejs.org/manual/#en/scenegraph)의 최상위 노드
+    - hierarchical parent/child tree like structure
+    - Children are positioned and oriented relative to their parent.
+    - 예를 들어 자동차가 움직이면, 자동차의 자식인 바퀴도 자동차를 따라 같이 움직임
 - 여러 개의 3D 오브젝트와 빛들이 모인 장면, 배경색 및 안개 등의 요소 포함
 
-## Camera
+## 1.3. Camera
 - 장면을 화면에 담기 위한 카메라
 - 카메라로 특정 위치를 비춰서 거기 안에 담긴 부분만 render에 데이터를 넘김
 - 시야각, 종횡비, 카메라 시작 끝 지점, 카메라 위치 등 설정
+- 카메라는 scenegraph 안에 꼭 있어야 하는 건 아님.
+- 만약 카메라가 부모 노드 하에 있으면, 다른 오브젝트들과 마찬가지로 부모가 움직이면 따라 움직인다
 
-# Window.requestAnimationFrame()
-- [📎 mdn 링크](https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame)
-- 애니메이션을 실행하고 싶을 때, 브라우저에게 다음 repaint전에 애니메이션을 업데이트하기 위해 특정 함수를 실행하도록 명령
-- 콜백 함수를 아규먼트로 가
+## 1.4. Mesh
+- 특정 Geometry를 특정 Material과 함께 그리는 것
+
+## 1.5. Geometry
+- sphere(구), cube 등과 같은 geometry(기하학)에서 vertex(꼭짓점) data를 나타냄
+
+## 1.6. Material
+- geometry를 그릴 때 사용하는 "surface" properties
+- 색깔, 얼마나 빛나는지 등
+
+## 1.7. Texture
+- 불러온 이미지 파일, 캔버스로부터 생성된 이미지, 다른 scene으로부터 렌더링된 이미지
+
+## 1.8. Light
 
 # 출처
 - https://threejs.org/manual/#en/fundamentals
