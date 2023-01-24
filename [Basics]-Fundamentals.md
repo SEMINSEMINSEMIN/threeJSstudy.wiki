@@ -37,6 +37,21 @@
 
 ## 1.8. Light
 
+# 2. [WebGLRenderer](https://threejs.org/docs/#api/en/renderers/WebGLRenderer)
+- WebGLRenderer는 3D를 캔버스에 렌더링하기 위해 WebGL을 사용한다.
+
+# 3. [PerspectiveCamera](https://threejs.org/docs/#api/en/cameras/PerspectiveCamera)
+<img width="533" alt="스크린샷 2023-01-24 오후 10 26 04" src="https://user-images.githubusercontent.com/104843477/214306561-d78416b7-276f-4ad3-acf6-008f7814c2bf.png">
+
+```js
+new THREE.PerspectiveCamera(fov, aspect, near, far)
+```
+- fov(field of view): 수직 방향에서의 각도(degress)
+- near보다 가깝거나 far보다 먼 것은 렌더링되지 않는다
+- near and far planes의 높이는 fov에 의해 결정된다.
+- near and far planes의 너비는 fov와 aspect에 의해 결정된다.
+- 이 네 개의 세팅은 "frustum"을 정의한다. 
+
 # 출처
 - https://threejs.org/manual/#en/fundamentals
 - https://www.youtube.com/watch?v=ZvumCDpleyI&list=PLkbzizJk4Ae9hHI_YUD3fRv8xLfS3jGEW&index=3
